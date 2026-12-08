@@ -1,6 +1,6 @@
 import unittest
 
-from autodev_smoke import add
+from autodev_smoke import add, subtract
 
 
 class TestAdd(unittest.TestCase):
@@ -20,6 +20,24 @@ class TestAdd(unittest.TestCase):
         self.assertEqual(add(3, 0), 3)
         self.assertEqual(add(0, -3), -3)
         self.assertEqual(add(-3, 0), -3)
+
+
+class TestSubtract(unittest.TestCase):
+    def test_subtraction(self):
+        self.assertEqual(subtract(5, 3), 2)
+        self.assertEqual(subtract(10, 4), 6)
+        self.assertEqual(subtract(0, 0), 0)
+
+    def test_negative_results(self):
+        self.assertEqual(subtract(3, 5), -2)
+        self.assertEqual(subtract(3, 10), -7)
+        self.assertEqual(subtract(-3, 5), -8)
+
+    def test_reversed_operands(self):
+        self.assertEqual(subtract(5, 3), 2)
+        self.assertEqual(subtract(3, 5), -2)
+        self.assertEqual(subtract(3, 5), -subtract(5, 3))
+        self.assertNotEqual(subtract(5, 3), subtract(3, 5))
 
 
 if __name__ == "__main__":
