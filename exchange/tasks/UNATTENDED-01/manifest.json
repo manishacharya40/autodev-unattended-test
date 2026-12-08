@@ -1,0 +1,50 @@
+{
+  "file_count": 9,
+  "files": [
+    {
+      "path": "changed_files.txt",
+      "bytes": 39,
+      "sha256": "5999c21595d168f46bac6c17578c74359c705f92c040eed4867f2efb9823c805"
+    },
+    {
+      "path": "changes.diff",
+      "bytes": 1060,
+      "sha256": "1fca7561e8dd174afc558410bd5bd3842ca27544f3557a504d077f4e771a4b7e"
+    },
+    {
+      "path": "commit_hash.txt",
+      "bytes": 41,
+      "sha256": "7cf849da54c5fbc68fd4148d3782eee85fe5ec1f2381545ddfcb9d17d87c193e"
+    },
+    {
+      "path": "implementation_summary.md",
+      "bytes": 76,
+      "sha256": "e057a5270198be07faaa3df5eebc461d99623932af2e18cac7d7f77491556eed"
+    },
+    {
+      "path": "instruction.json",
+      "bytes": 609,
+      "sha256": "55745150a1484348e3cd9d90f647a8ba3e9db6b6d52defbd8443718452cc0cf1"
+    },
+    {
+      "path": "limitations.md",
+      "bytes": 86,
+      "sha256": "a7e3c3ec3737d785cd31583752b7045ed6677c75c2d1b5341673da5d907006a1"
+    },
+    {
+      "path": "status.json",
+      "bytes": 205,
+      "sha256": "78ce84c883cd6cd98b6b15de83b4d550c571c60467f19944c02b87bf2ed5e8a4"
+    },
+    {
+      "path": "test_results.md",
+      "bytes": 548,
+      "sha256": "c770419d73e4076e4f0e7ce2fbfa513500f8bdf4d3070cdb2023f1cd233bead3"
+    },
+    {
+      "path": "worker_result.json",
+      "bytes": 145,
+      "sha256": "31c8d58d6f1f743ef2e7ae88eb36263bf057be6a3d803e10c2e625e9d6936a3d"
+    }
+  ]
+}

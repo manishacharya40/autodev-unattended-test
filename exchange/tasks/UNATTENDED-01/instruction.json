@@ -1,0 +1,10 @@
+{
+  "task_id": "UNATTENDED-01",
+  "objective": "Create autodev_smoke.py with add(a, b), and test_autodev_smoke.py with standard-library unittest tests for positive, negative, and zero addition operands. Inspect the two files and report the edits. AutoDev will run the approved check and publish the evidence.",
+  "acceptance_criteria": [
+    "The pinned diff contains a working add(a, b) and tests for positive, negative, and zero addition operands.",
+    "Only the two approved source paths changed.",
+    "Pinned evidence includes the actual unittest output and exit code 0."
+  ],
+  "corrects_task": null
+}
