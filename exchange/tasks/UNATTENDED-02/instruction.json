@@ -1,0 +1,11 @@
+{
+  "task_id": "UNATTENDED-02",
+  "objective": "Add subtract(a, b) and unittest cases for subtraction and operand order in the same two files. Preserve add and its tests, inspect the result, then report the edits. AutoDev will run the approved check and publish the evidence.",
+  "acceptance_criteria": [
+    "The pinned diff adds subtract(a, b) and tests that cover negative results and reversed operands.",
+    "The addition implementation and its existing tests remain intact.",
+    "Only the two approved source paths changed.",
+    "Pinned evidence shows the complete addition and subtraction tests passing with exit code 0."
+  ],
+  "corrects_task": null
+}

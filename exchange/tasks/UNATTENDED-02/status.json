@@ -1,0 +1,7 @@
+{
+  "task_id": "UNATTENDED-02",
+  "status": "COMPLETED",
+  "review_branch": "development",
+  "evidence_path": "exchange/tasks/UNATTENDED-02",
+  "commit_after": "ec32eefae012b0465261b8e3ef77a1e53ecbfa76"
+}
